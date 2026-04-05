@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Objet Setting - Modifier les valeurs d'un objet</h1>
+    <script>
+      const settings = {
+        theme: "Wordpress",
+        notifications: false,
+        language: "fr",
+      };
+      settings.notifications = true;
+      const settingsString = {};
+      for (const key in settings) {
+        settingsString[key] = String(settings[key]);
+      }
+      console.log(settings);
+      console.log(settingsString);
+    </script>
+  </body>
+</html>
+<!-- Modifier les valeurs d'un objet
+Crée un objet appelé settings avec : theme, notifications, language
+Change la valeur de notifications
+Crée un nouvel objet où toutes les valeurs sont des chaînes de caractères uniquement -->

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Objet Book - Parcourir un tableau d'objets</h1>
+    <script>
+      const books = [
+        { title: "Book A", pages: 447 },
+        { title: "Book B", pages: 230 },
+        { title: "Book C", pages: 159 },
+      ];
+
+      for (const book of books) {
+        console.log(book.title);
+      }
+
+      for (const book of books) {
+        console.log(book.pages);
+      }
+    </script>
+  </body>
+</html>
+<!-- Exercice 11 – Parcourir un tableau d'objets
+Crée un tableau appelé books qui contient 3 objets, chacun avec : title, pages
+Affiche :
+
+Tous les titres des livres
+Tous les nombres de pages -->

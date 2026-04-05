@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>L'objet Phone - Destructuring avec changement de nom</h1>
+    <script>
+      const phone = {
+        brand: "Samsung",
+        model: "Note 20",
+        price: 850,
+      };
+      const { brand: phoneBrand, model: phoneModel, price } = phone;
+      console.log(phoneBrand, phoneModel, price);
+    </script>
+  </body>
+</html>
+<!-- Exercice 6 – Destructuring avec renommage
+Crée un objet appelé phone avec : brand, model, price
+Effectue le destructuring de sorte que :
+
+brand soit stocké dans une variable appelée phoneBrand
+model soit stocké dans une variable appelée phoneModel
+Affiche les variables -->

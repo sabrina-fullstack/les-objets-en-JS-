@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>City Info - for...in</h1>
+    <script>
+      const cityInfo = {
+        name: "Beeri",
+        population: 1047,
+        country: "Israel",
+      };
+      for (const key in cityInfo) {
+        console.log(`${key} : ${cityInfo[key]}`);
+
+        if (typeof cityInfo[key] === "number") {
+          console.log(cityInfo[key]);
+        }
+      }
+    </script>
+  </body>
+</html>
+<!-- Exercice 4 – Parcourir avec for...in
+Crée un objet appelé cityInfo avec : name, population, country
+Utilise for...in pour :
+
+Afficher chaque clé et sa valeur
+Afficher uniquement les valeurs qui sont des nombres -->

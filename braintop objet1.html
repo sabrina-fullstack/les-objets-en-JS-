@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <!-- Exercice 1 – Objets de base : création et accès
+Crée un fichier appelé object-basics.js
+
+Crée un objet person avec : name, age, city et la propriété isStudent
+Affiche chaque propriété avec la dot notation
+Ajoute une nouvelle propriété email avec la dot notation
+Supprime la propriété isStudent
+Utilise la bracket notation avec une variable pour accéder à une propriété dynamiquement: cest le for ....in avec key ( cote dynamique)
+
+Auto-évaluation :
+
+Est-ce que tu peux accéder à toutes les propriétés ?
+Après delete, est-ce que isStudent affiche undefined ? -->
+  <body>
+    <h1>Exercice 1 – Objets de base : création et accès</h1>
+    <script>
+      const person = {
+        name: "Julie",
+        age: 25,
+        city: " Tel Aviv",
+        isStudent: false,
+      };
+      console.log(person.name);
+      console.log(person.age);
+      console.log(person.city);
+      console.log(person.isStudent);
+
+      person.email = "julie@gmail.com";
+      console.log(person.email);
+      delete person.isStudent;
+      console.log(person.isStudent);
+      console.log(person);
+
+      const myPropriete = "name";//bracket notation — pas de {} !
+      console.log(person[myPropriete]);
+    </script>
+  </body>
+</html>

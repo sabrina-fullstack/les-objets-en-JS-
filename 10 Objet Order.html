@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Objet Order - Complet - Tout combiner</h1>
+    <script>
+      const order = {
+        id: 457,
+        total: 150,
+        customer: {
+          name: "John",
+          email: "john@gmail.com",
+        },
+      };
+
+      // Destructuring ✅ lexercise demande pas total
+      const { id, customer } = order;
+      console.log(id); // 457
+      console.log(customer); // {name: "John", email: "john@gmail.com"}
+
+      // Optional chaining ✅
+      console.log(order.customer?.email); // "john@gmail.com" //Le ?. dit : "si customer existe, accède à email, sinon renvoie undefined"
+
+      // Toutes les clés ✅
+      console.log(Object.keys(order)); // ["id", "total", "customer"]
+
+      // Valeurs nombres → BESOIN de for...in ✅
+      for (const key in order) {
+        if (typeof order[key] === "number") {
+          console.log(order[key]);
+        }
+      }
+    </script>
+  </body>
+</html>
+<!-- // Exercice 10 – Tout combiner // Crée un objet appelé order avec : id, total,
+customer (objet interne avec : name, email) // Effectue : // Destructuring de id
+et customer // Accès à email avec l'optional chaining // Affiche toutes les clés
+// Affiche uniquement les valeurs qui sont des nombres -->

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Object Course - Destructuring Basics</h1>
+    <script>
+      const course = {
+        title: "Patisserie",
+        duration: 12,
+        teacher: " Chef Cohen Tsvi",
+      };
+      const { title, duration, teacher } = course;
+
+      console.log(title);
+      console.log(duration);
+      console.log(teacher);
+    </script>
+  </body>
+</html>
+<!-- Exercice 5 – Destructuring de base
+Crée un objet appelé course avec : title, duration, teacher
+Effectue le destructuring et affiche chaque variable séparément -->

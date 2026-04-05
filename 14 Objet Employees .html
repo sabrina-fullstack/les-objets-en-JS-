@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- מצא את העובד שתפקידו הוא "manager" הדפס את שמו21:20Exercice 14 – Rechercher dans un tableau
+Crée un tableau appelé employees qui contient : name, role
+Trouve l'employé dont le rôle est "manager"
+Affiche son nom -->
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Objet employees - Rechercher dans un tableau avec Find</h1>
+    <script>
+      const employees = [
+        { name: "Robert", role: "ouvrier" },
+        { name: "Julie", role: "manager" },
+        { name: "Jean", role: "directeur" },
+        { name: "Jennie", role: "secretaire" },
+      ];
+
+      const manager = employees.find((employee) => employee.role === "manager");
+      console.log(manager.name);
+    </script>
+  </body>
+</html>

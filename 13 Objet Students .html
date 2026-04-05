@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Utiliser map - Crée un tableau</h1>
+    <script>
+      const students = [
+        { name: "Charlotte", grade: 18 },
+        { name: "Laure", grade: 8 },
+        { name: "Reine", grade: 15 },
+        { name: "Jean", grade: 20 },
+      ];
+      const nameStudents = students.map((student) => student.name);
+      console.log(nameStudents); // ["Charlotte", "Laure", "Reine", "Jean"]
+
+      const gradeStudents = students.map((student) => student.grade * 2);
+      console.log(gradeStudents); // [36, 16, 30, 40]
+    </script>
+  </body>
+</html>
+
+<!-- Explication de .map() :
+CodeSignificationstudents.map(...)parcourt chaque objet du tableaustudent => student.namepour chaque objet, prend uniquement le nomstudent => student.grade * 2pour chaque objet, multiplie la note par 2
+
+.map() crée automatiquement un nouveau tableau — pas besoin de l'écrire manuellement 🎯 -->

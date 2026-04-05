@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <!-- Exercice 2 – Méthodes d'objet et this
+Crée un fichier appelé object-methods.js
+
+Crée un objet bankAccount avec :
+
+owner (string), balance (number)
+Une méthode deposit(amount) qui ajoute au solde === une methode cest une FONCTION a l'interieur d'un objet
+Une méthode withdraw(amount) qui réduit le solde (s'il y a assez d'argent)
+Une méthode getBalance() qui retourne une chaîne formatée === cest la fonction THIS qui est l'objet lui meme
+Effectue quelques opérations et affiche le solde après chacune
+balance-le solde = la somme d'argent sur le compte
+deposit-déposer = ajouter de l'argent
+withdraw-retirer = enlever de l'argent
+
+Auto-évaluation :
+Est-ce que withdraw empêche de descendre en dessous de 0 ?
+Est-ce que this.balance fait bien référence au solde de l'objet ? -->
+  <body>
+    <h1>Méthodes d'objet et this</h1>
+    <script>
+      const bankAccount = {
+        owner: "Julie",
+        balance: 1000,
+
+        deposit: function (amount) {
+          this.balance = this.balance + amount;
+        },
+
+        withdraw: function (amount) {
+          // ✅ DANS l'objet
+          if (this.balance >= amount) {
+            this.balance = this.balance - amount;
+          } else {
+            // ✅ else après }
+            console.log("Pas assez d'argent !");
+          }
+        },
+
+        getBalance: function () {
+          // ✅ DANS l'objet
+          return `Solde de ${this.owner} : ${this.balance}€`;
+        },
+      }; // ← fin de l'objet
+
+      // EN DEHORS de l'objet ✅
+      console.log(bankAccount.getBalance());
+      bankAccount.deposit(500); // on ajoute 500€
+      console.log(bankAccount.getBalance()); // Solde de Julie : 1500€
+      bankAccount.withdraw(200); // on retire 200€
+      console.log(bankAccount.getBalance()); // Solde de Julie : 1300€
+      bankAccount.withdraw(8000); // on essaie de retirer trop
+      console.log(bankAccount.getBalance()); // Pas assez d'argent !
+    </script>
+  </body>
+</html>

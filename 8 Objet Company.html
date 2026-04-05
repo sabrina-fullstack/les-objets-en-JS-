@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Objet Company -Objet imbriqué</h1>
+    <script>
+      const company = {
+        name: "QAssurance",
+        department: {
+          employees: 45,
+          manager: "Elie Cohen",
+        },
+      };
+      console.log(company.name);
+      console.log(company.department.manager);
+      console.log(company.department.employees);
+    </script>
+  </body>
+</html>
+<!-- Exercice 8 – Objet imbriqué
+Crée un objet appelé company avec : name, department (objet interne avec : manager, employees)
+Affiche :
+
+Le nom de la société
+Le nom du manager
+Le nombre d'employés -->

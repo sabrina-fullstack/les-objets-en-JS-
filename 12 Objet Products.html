@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Objet produits - Filtrer des données et Crée un tableau</h1>
+    <script>
+      const products = [
+        { name: "Channel", price: 259 },
+        { name: "Dior", price: 859 },
+        { name: "Armani", price: 759 },
+        { name: "PacoRabanne", price: 99 },
+      ];
+      for (const product of products) {
+        if (product.price >= 100) {
+          console.log(product.name, product.price);
+        }
+      }
+
+      // Exercice 12 – Filtrer des données
+      // Crée un tableau appelé products qui contient des objets avec : name, price
+      // Affiche uniquement les produits dont le prix est supérieur à 100
+    </script>
+  </body>
+</html>

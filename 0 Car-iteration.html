@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Car iteration - Objects</h1>
+    <script>
+      const car = {
+        brand: "Toyota",
+        year: 2020,
+        color: "red",
+        isElectric: false,
+      };
+      // חלק א – מעבר על האובייקט - PARTIE 1
+      // For ...in parcours les cles de l'objet
+      for (const key in car) {
+        console.log(`${key} : ${car[key]}`); // השתמש ב־for...in כדי להדפיס: on affiche la cle et la valeur associe
+
+        // חלק ב – תנאים  - PARIE 2 Condition dans la boucle , si la cle est "year", afficher " This..." et afficher les valeurs string seulement
+        if (key === "year") {
+          console.log("This is the car year");
+        }
+        if (typeof car[key] === "string") {
+          console.log(car[key]);
+        }
+      }
+      console.log("Keys : ", Object.keys(car)); // הדפס את כל המפתחות בעזרת Object.keys renvoie un tableau de cles- en dehors des {}
+      console.log("Keys : ", Object.values(car)); // הדפס את כל הערכים בעזרת Object.values renvoie un tableau de valeurs - en dehors des {}
+
+      // חלק ג – עבודה עם מידע - PARTIE 3 - travail sur les donnes
+
+      // Crée un nouveau tableau de toutes les clés en minuscules (même si elles le sont déjà — utilise toLowerCase)
+
+      const LowerCaseKeys = Object.keys(car).map((key) => key.toLowerCase());
+      console.log(LowerCaseKeys); // ["brand", "year", "color", "iselectric"]
+      // Object.keys(car) → renvoie ["brand", "year", "color", "isElectric"]
+      //.map() → parcourt chaque clé et applique une fonction
+      // key.toLowerCase() → convertit chaque clé en minuscules
+      // Le résultat est sauvegardé dans lowerCaseKeys
+
+      // Crée un nouvel objet appelé carCopy dans lequel
+
+      const carCopy = {};
+      for (const key in car) {
+        if (typeof car[key] === "boolean") {
+          // ← vérifier le TYPE d'abord
+          carCopy[key] = car[key] ? "YES" : "NO";
+        } else {
+          carCopy[key] = car[key]; // ← copier sans modifier
+        }
+      }
+      console.log(carCopy);
+
+      // חלק ד – מתקדם - Partie 4 – Avancé
+      // Ajoute une nouvelle propriété appelée model (ex: "Corolla")
+      // Supprime la propriété color
+      // Vérifie :
+      // Est-ce que color renvoie undefined ?
+
+      car.model = "Corolla";
+      delete car.color;
+      console.log(car.color);
+      console.log(car);
+
+      //       האם אתה מבין מתי להשתמש ב־for...in?
+      // האם אתה יודע להבדיל בין keys ל-values?
+      // האם הצלחת ליצור אובייקט חדש בלי להרוס את המקורי?
+      // שיעורי בית
+      // דף תרגול – אובייקטים ב־JavaScript
+
+      // Est-ce que tu comprends quand utiliser for...in ? Afin de parcourir les cles de lobjet car et car keys pour acceder aux valeurs
+      // Est-ce que tu sais distinguer les clés des valeurs ? , Model cest la cle et Corrola la valeurs - car["model"] ou car.model → "Corolla"
+      // Est-ce que tu as réussi à créer un nouvel objet sans détruire l'original ? Oui, car on a creer carCopy sans toucher a Car pour ne pas toucher loriginal mais juste le copier
+
+      //
+    </script>
+  </body>
+</html>

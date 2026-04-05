@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Exercice 15 – Objet imbriqué dans un tableau
+Crée un tableau appelé orders qui contient des objets avec : id, details (objet interne avec : price, quantity) a mettre entre {}
+Affiche :
+
+Tous les id
+Le prix de chaque commande
+ La quantité de chaque commande -->
+    <!-- //attention = orders est un tableau donc il faut une boucle :  -->
+  </head>
+  <body>
+    <h1>Objet imbriqué dans un tableau</h1>
+    <script>
+      const orders = [
+        { id: 14, details: { price: 158, quantity: 8 } },
+        { id: 15, details: { price: 258, quantity: 5 } },
+        { id: 11, details: { price: 14, quantity: 2 } },
+        { id: 8, details: { price: 1000, quantity: 1 } },
+      ];
+      for (const order of orders) {
+        console.log(order.id);
+        console.log(order.details.price);
+        console.log(order.details.quantity);
+      }
+    </script>
+  </body>
+</html>

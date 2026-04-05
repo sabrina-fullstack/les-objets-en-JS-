@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>L'objet Movie - Ajouter et Supprimer</h1>
+    <script>
+      const movie = {
+        name: "Dracula",
+        year: 2025,
+        rating: "ridicule",
+      };
+      movie.genre = "horreur";
+
+      delete movie.rating;
+      console.log(movie.rating);
+      console.log(movie);
+    </script>
+  </body>
+</html>
+<!-- Exercice 2 – Ajout et suppression
+Crée un objet appelé movie avec : name, year, rating
+Ajoute une nouvelle propriété appelée genre
+Supprime la propriété rating
+Vérifie la valeur de rating après la suppression -->
